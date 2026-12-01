@@ -1,0 +1,53 @@
+.heading {
+  max-width: 680px;
+  margin-bottom: var(--space-7);
+}
+
+.center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  color: var(--ican-orange-dark);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Little diamond before the eyebrow — a nod to the logo mark */
+.eyebrow::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background: var(--ican-orange);
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+
+.title {
+  font-size: var(--text-2xl);
+}
+
+.intro {
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+}
+
+.light .eyebrow {
+  color: var(--ican-yellow);
+}
+.light .eyebrow::before {
+  background: var(--ican-yellow);
+}
+.light .title {
+  color: #fff;
+}
+.light .intro {
+  color: rgb(255 255 255 / 0.8);
+}

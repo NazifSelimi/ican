@@ -1,0 +1,31 @@
+.banner {
+  background: var(--ican-navy-dark);
+  color: #fff;
+  font-size: var(--text-sm);
+}
+
+.banner p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-1) var(--space-4);
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+  text-align: center;
+}
+
+.banner strong {
+  color: var(--ican-lime);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.meta {
+  color: rgb(255 255 255 / 0.8);
+}
+
+.banner a {
+  color: var(--ican-yellow);
+  font-weight: 700;
+}

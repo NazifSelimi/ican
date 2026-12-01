@@ -1,0 +1,74 @@
+/*
+ * DESIGN TOKENS — the single source of truth for the iCan brand.
+ * Every colour, font and spacing value in the site comes from here,
+ * so if the brand changes you only edit this one file.
+ *
+ * Source: iCan Visual Guidelines (Brandbook pdf.pdf)
+ */
+:root {
+  /* ---- Brand palette (brandbook p.12) ---- */
+  --ican-lime: #bee100;   /* RGB 190/225/0   */
+  --ican-orange: #ff8737; /* RGB 255/135/55  */
+  --ican-navy: #00416e;   /* RGB 0/65/110    */
+  --ican-blue: #00a5ff;   /* RGB 0/165/255   */
+  --ican-yellow: #ffc300; /* RGB 255/195/0   */
+
+  /*
+   * Shades & tints. The brandbook says: "When we need alternative colors,
+   * we use the shades of intensity of the existing ones." (p.22–23)
+   * So these are only lighter/darker versions of the five above.
+   */
+  --ican-navy-dark: #002a48;
+  --ican-lime-dark: #5f7000;   /* dark enough to use as text on white */
+  --ican-orange-dark: #b34d00;
+  --ican-blue-dark: #0069a6;
+
+  --ican-lime-tint: #f3f9cc;
+  --ican-orange-tint: #ffe7d7;
+  --ican-blue-tint: #d9f1ff;
+  --ican-yellow-tint: #fff3cc;
+  --ican-navy-tint: #e3ecf3;
+
+  /* ---- Semantic colours (what components actually use) ---- */
+  --color-text: #0e2236;
+  --color-text-muted: #4a5d70;
+  --color-heading: var(--ican-navy);
+  --color-bg: #ffffff;
+  --color-bg-soft: #f6f8fa;
+  --color-border: #dde4ea;
+  --color-focus: var(--ican-blue);
+
+  /* ---- Typography (brandbook p.9–10) ----
+   * Titles/subtitles: PT Sans Bold. Body: PT Sans Regular.
+   * (Montserrat ExtraBold is only used inside the logo, which is an SVG.)
+   */
+  --font-sans: 'PT Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.75rem, 1.2rem + 2vw, 2.5rem);
+  --text-3xl: clamp(2.25rem, 1.4rem + 3.6vw, 4rem);
+
+  /* ---- Spacing scale ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* ---- Shape & layout ---- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --container: 1180px;
+  --header-height: 76px;
+
+  --shadow-card: 0 1px 2px rgb(0 65 110 / 0.06), 0 8px 24px rgb(0 65 110 / 0.08);
+}

@@ -1,0 +1,86 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-9) var(--space-8);
+  background: var(--color-bg-soft);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  margin-bottom: var(--space-3);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ican-orange-dark);
+}
+
+.title {
+  max-width: 16ch;
+  font-size: var(--text-3xl);
+}
+
+.text {
+  max-width: min(56ch, 58%);
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+}
+
+/* Two rounded diagonal bands, like the brand cover */
+.bands {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.bands span {
+  position: absolute;
+  width: 200px;
+  height: 640px;
+  border-radius: 100px;
+  transform: rotate(45deg);
+  top: -220px;
+}
+.bands span:first-child {
+  right: 8%;
+  background: var(--band-a);
+}
+.bands span:last-child {
+  right: -6%;
+  background: var(--band-b);
+}
+
+/* Colour themes: each picks two brand colours for the bands */
+.lime   { --band-a: var(--ican-lime);   --band-b: var(--ican-yellow); }
+.orange { --band-a: var(--ican-orange); --band-b: var(--ican-yellow); }
+.blue   { --band-a: var(--ican-blue);   --band-b: var(--ican-navy); }
+.yellow { --band-a: var(--ican-yellow); --band-b: var(--ican-orange); }
+.navy   { --band-a: var(--ican-navy);   --band-b: var(--ican-blue); }
+
+@media (max-width: 820px) {
+  .hero {
+    padding-block: var(--space-8) var(--space-7);
+  }
+  /* smaller pills tucked into the top-right corner so they never sit under the text */
+  .bands span {
+    width: 70px;
+    height: 260px;
+    border-radius: 35px;
+    top: -150px;
+  }
+  .bands span:first-child {
+    right: 70px;
+  }
+  .bands span:last-child {
+    right: -10px;
+  }
+  .title {
+    max-width: 12ch;
+  }
+  .text {
+    max-width: 56ch;
+  }
+}
