@@ -97,7 +97,7 @@ export const site = {
 
   // Opening hours (same as on Google Maps)
   hours: [
-    { days: 'Monday – Friday', hours: '08:00 – 16:00' },
+    { days: 'Monday – Friday', hours: '08:00 – 00:00' },
     { days: 'Saturday – Sunday', hours: 'Closed' },
   ] satisfies OpeningHours[],
 }
