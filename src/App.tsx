@@ -5,6 +5,7 @@ import { ProgramsPage } from './pages/ProgramsPage'
 import { AboutPage } from './pages/AboutPage'
 import { ContactPage } from './pages/ContactPage'
 import { NotFoundPage } from './pages/NotFoundPage'
+import { InitiativesPage } from './pages/InitiativesPage'
 import { CulturalNightPage } from './pages/cultural-night/CulturalNightPage'
 
 /*
@@ -25,6 +26,7 @@ export default function App() {
         <Route path="programs" element={<ProgramsPage />} />
         <Route path="about" element={<AboutPage />} />
         <Route path="contact" element={<ContactPage />} />
+        <Route path="initiatives" element={<InitiativesPage />} />
         <Route path="cultural-night" element={<CulturalNightPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>

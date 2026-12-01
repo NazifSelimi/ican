@@ -63,6 +63,85 @@
   background: var(--ican-lime);
 }
 
+/* ---- Dropdown (e.g. Initiatives) ---- */
+.dropdown {
+  position: relative;
+}
+.dropdownTop {
+  display: flex;
+  align-items: center;
+}
+.dropdownTop .link {
+  padding-right: var(--space-1);
+}
+.caret {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 36px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--ican-navy);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.caret:hover {
+  background: var(--ican-navy-tint);
+}
+/* A small "v" drawn with two borders of a rotated square */
+.chevron {
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border-right: 2.5px solid currentColor;
+  border-bottom: 2.5px solid currentColor;
+  transform: rotate(45deg);
+}
+.dropdownOpen .caret {
+  transform: rotate(180deg);
+}
+
+/* .nav ul is a flex row, so the sub-menu resets that */
+.nav .submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  display: none;
+  flex-direction: column;
+  gap: 0;
+  min-width: 240px;
+  padding: var(--space-2);
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md, 12px);
+  box-shadow: 0 16px 32px rgb(0 65 110 / 0.14);
+}
+/* Open on hover (mouse) or when toggled with the arrow button (touch / keyboard) */
+.dropdown:hover .submenu,
+.dropdownOpen .submenu {
+  display: flex;
+}
+
+.subLink {
+  display: block;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.subLink:hover {
+  background: var(--ican-navy-tint);
+  color: var(--ican-navy);
+}
+.subLink[aria-current='page'] {
+  color: var(--ican-navy);
+  background: var(--ican-lime-tint);
+}
+
 /* ---- Mobile menu ---- */
 .menuToggle {
   display: none;
@@ -139,5 +218,26 @@
   .active::after {
     right: auto;
     width: 32px;
+  }
+
+  /* On mobile, sub-links are always listed under their parent, indented */
+  .caret {
+    display: none;
+  }
+  .nav .submenu {
+    position: static;
+    display: flex;
+    min-width: 0;
+    padding: 0 0 0 var(--space-5);
+    border: 0;
+    border-left: 3px solid var(--ican-lime);
+    margin-left: var(--space-3);
+    border-radius: 0;
+    box-shadow: none;
+    background: none;
+  }
+  .subLink {
+    padding: var(--space-2) var(--space-3);
+    white-space: normal;
   }
 }

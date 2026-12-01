@@ -7,6 +7,8 @@
  * TODO(iCan team): replace everything marked "PLACEHOLDER" with real details.
  */
 
+import { initiatives } from './initiatives'
+
 // ---------- Types ----------
 // TypeScript "types" describe the shape of our data. If you forget a field
 // or misspell one, the editor will underline it in red before you even run the site.
@@ -32,6 +34,7 @@ export type IconName =
 export interface NavLink {
   label: string
   to: string
+  children?: NavLink[] // optional sub-menu (shown as a dropdown)
 }
 
 export interface Feature {
@@ -79,6 +82,15 @@ export const site = {
   nav: [
     { label: 'Home', to: '/' },
     { label: 'Programs', to: '/programs' },
+    {
+      label: 'Initiatives',
+      to: '/initiatives',
+      // The dropdown lists every initiative from src/content/initiatives.ts
+      children: [
+        { label: 'All youth initiatives', to: '/initiatives' },
+        ...initiatives.map((i) => ({ label: i.title, to: i.to })),
+      ],
+    },
     { label: 'About', to: '/about' },
     { label: 'Contact', to: '/contact' },
   ] satisfies NavLink[],
